@@ -1,0 +1,6 @@
+{
+  "name": "RoboQuest: Scrap-Metal Saga",
+  "description": "An interactive, story-driven robotics adventure for kids featuring visual Action-Card coding, a physics-based Virtual Twin simulator, Ghost-Code AR vision, robot workshop, and real hardware export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
